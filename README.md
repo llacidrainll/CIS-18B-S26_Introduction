@@ -1,1 +1,3 @@
-# CIS-18B-S26_Introduction
+George Garcia
+John O'Connor
+32592
